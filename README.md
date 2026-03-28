@@ -1,6 +1,16 @@
-# -Nikhil-portfolio
+# My Portfolio Wesbite - Overview 🚀
 
-A personal digital portfolio built with React and Vite, showcasing my latest projects, technical skills, and professional experience as a developer.
+This repository contains the open source version of my porfolio website.
+Do check it out!
 
-Welcome to my interactive digital portfolio! This project is a responsive web application built using React, Vite, and modern styling techniques. It serves as a central hub for my professional journey, featuring detailed case studies of my past projects, an overview of my technical toolset, and ways to get in touch for collaborations.
+## Instructions 🛠️
 
+I have modified the gsap club plugins with the trial plugins, but with the trial plugin you cannot host it🔴. So for Club plugins, Check out here: https://gsap.com/docs/v3/Installation/
+
+**Techstack** - React, TypeScript, GSAP, ThreeJS, WebGL, HTML, Css, JavaScript
+
+![Portfolio-Preview](public/images/preview.png)
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).

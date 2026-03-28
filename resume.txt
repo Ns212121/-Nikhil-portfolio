@@ -1,0 +1,114 @@
+
+
+Nikhil Saraf
+Business Analyst
+Nikhilsaraf76@gmail.com
+ 
++91 9662176745
+ 
+Gandhinagar, India
+ 
+linkedin.com/in/nikhil-saraf-70984b200
+ 
+Professional Summary
+Business Analyst with 3 years of experience in Business Requirements Analysis, process analysis, and 
+stakeholder collaboration for enterprise and consumer-facing systems. Proven ability to assess current-state 
+processes, gather and document business requirements, define future-state solutions, and work closely with 
+technical teams in Agile environments. Strong at bridging business needs with technology to deliver efficient, 
+scalable solutions. Currently enrolled in MSc program with Queens University Belfast.
+Experience
+Project Trainee Intern, Niyo Solutions Inc
+•Assisted in project planning, executing, and documenting, conducted
+research and analysis, collaborated with cross-functional teams, and
+01/2023 – 03/2023
+Bangalore, India
+supported client interactions to ensure successful project delivery while
+gaining hands-on experience in tools and methodologies.
+•Supported cross-functional teams in project planning and documentation,
+collaborated with internal stakeholders, and assisted in research for project
+enhancement.
+Business Analyst, Odoo IN
+•Analyzed business processes across Purchase, Inventory, Manufacturing, and 
+Accounting modules to identify gaps and improvement opportunities.
+•Elicited, documented, and validated business requirements by collaborating 
+with business users, internal stakeholders, and cross-functional teams.
+04/2023 – 02/2026
+Gandhinagar, India
+•Created clear documentation including process flows, functional requirements, 
+and solution notes to support implementation and troubleshooting.
+•Acted as a bridge between business stakeholders and technical teams, 
+translating requirements into actionable functional inputs.
+•Participated in Agile delivery, supporting sprint-based execution, UAT, and 
+release validation for new features and fixes.
+•Conducted Root Cause Analysis (RCA) for production issues and proposed long-
+term process or system-level solutions.
+•Built dashboards and KPI reports to support decision-making and operational 
+monitoring.
+•Facilitated discussions with external clients to understand requirements, validate 
+solutions, and ensure alignment with business needs.
+•Automated recurring reports and workflows using Excel (Power Query, VBA), 
+improving efficiency and reducing manual effort by ~60 hours/ month.
+•Resolved 2000+ functional and technical issues by systematically analyzing 
+business problems, collaborating with customers through on-site visits, email, 
+and Google Meet, and coordinating with internal teams to deliver accurate and 
+timely solutions.
+•Presented at Odoo Community Days (OCD) on Manufacturing (with Quality 
+Control) and Social Marketing modules, showcasing business scenarios, system 
+workflows, and best practices for operational efficiency.
+
+Education
+Master of Science (MSc), Queenʼs University Belfast – GIFT City Campus 
+Business Analytics 
+02/2026 – Present
+Master of Business Administration (MBA), Parul University, Vadodara
+Big Data and Business Analytics                         (7.8 CGPA)
+08/2021 – 03/2023
+Vadodara, India
+Bachelor of Science (BSc), KBS and NATARAJ Professionals College (VNSGU), Vapi
+Computer Science                                                    (6.9 CGPA)
+05/2017 – 05/2020
+Vapi, India
+Skills
+Analytics & Tools
+•SQL (fundamentals)
+•Excel /  Google Sheets (Power Query, Pivot Tables, 
+VBA)
+•Dashboards & KPI Tracking
+•ERP & System Integrations
+•Automation & Workflow Optimization
+•R programming
+Methodologies & Tools
+•Agile /  Sprint-based Delivery
+•JIRA & Confluence (documentation & tracking)
+•UAT & Release Validation
+Business Analysis
+•Business Requirements Analysis
+•AS-IS /  TO-BE Process Mapping
+•Requirement Elicitation & Validation
+•Stakeholder Management
+•Solution Design Support
+Analytics & Reporting
+•Excel /  Google Sheets (Power Query, Pivot Tables, 
+VBA)
+•SQL (Fundamentals)
+•Dashboards & KPI Tracking
+Key Projects & Case Studies
+Sales Data Analysis Project
+•Analyzed sales data for a retail company using Excel to identify top-
+performing products and optimize inventory levels.
+•Presented findings to a team of 10, leading to a 15% improvement in stock
+turnover
+Cost Optimization Case Study
+•Developed a cost-saving strategy for a hypothetical retail business, reducing
+operational costs by 15%
+System Automation
+Built rules and scheduled actions to reduce manual operations and improve efficiency.
+Sales & Demand Forecasting
+Improved demand accuracy by 20% using historical trends and seasonality.
+Publications
+IRJMETS
+Conducted research on employee attrition, focusing on its impact on customer
+loss, workplace satisfaction, and organizational effectiveness. Used secondary
+01/06/2023
+data to identify causes of job-related dissatisfaction and proposed policy
+improvements to reduce attrition.
